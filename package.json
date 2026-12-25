@@ -1,0 +1,18 @@
+{
+  "name": "study-track",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A study workspace with a native C storage and analytics backend.",
+  "scripts": {
+    "build": "node scripts/build-vercel.mjs",
+    "build:local": "node scripts/build.mjs",
+    "build:wasm": "node scripts/build-wasm.mjs",
+    "vercel-build": "node scripts/build-vercel.mjs",
+    "preview:vercel": "node scripts/preview-vercel.mjs",
+    "start": "node server.mjs",
+    "test": "node tests/hosted.mjs",
+    "test:local": "node tests/smoke.mjs"
+  },
+  "engines": { "node": "22.x" }
+}

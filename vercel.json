@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/analytics.mjs": {
+      "includeFiles": "backend/study_backend.wasm"
+    }
+  }
+}

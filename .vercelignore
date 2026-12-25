@@ -1,0 +1,6 @@
+data/
+backend/.build/
+backend/study_backend.exe
+backend/study_backend
+dist/
+*.zip
